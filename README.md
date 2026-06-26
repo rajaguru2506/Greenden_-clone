@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌿 Greenden
 
 **Greenden** is a responsive website designed using **HTML** and **Tailwind CSS**. It offers a clean, modern user interface that introduces students to real-world website layout practices. The project focuses on using Tailwind’s utility-first classes to build attractive, flexible, and responsive designs.
@@ -55,3 +56,6 @@ Add form validation for contact page
 Make it a full-stack project
 
 
+=======
+# Greenden_-clone
+>>>>>>> dff5c76424658eb700b5e9e4c5cbcc65afcdde2a
